@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HTMLCode",
+  "description": "Schema for returning modified HTML code only",
+  "type": "object",
+  "properties": {
+    "html": {
+      "type": "string",
+      "description": "The modified HTML code after applying background changes, text changes, or position adjustments."
+    }
+  },
+  "required": ["html"],
+  "additionalProperties": false
+}
